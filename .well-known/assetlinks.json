@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.mamma.recipebook",
+      "sha256_cert_fingerprints": [
+        "56:51:5F:2A:28:DE:BF:42:BD:58:61:F7:6F:32:9C:52:AF:1B:36:80:34:92:9C:63:4F:C0:51:45:1B:D6:FF:CD"
+      ]
+    }
+  }
+]
